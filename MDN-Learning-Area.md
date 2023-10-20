@@ -223,7 +223,7 @@
 
 ## [Tools and testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing)
 
-### [Client-side web development tools]
+### Client-side web development tools
 
 - [ ] - [Understanding client-side web development tools](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools)
 - [ ] - [Client-side tooling overview](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Overview)
@@ -289,7 +289,7 @@
 - [ ] [Building Angular applications and further resources](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_building)
 
 ### [Git and GitHub](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
-- [Git and GitHub](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
+- [ ] [Git and GitHub](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
 
 ### [Cross browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing)
 
@@ -313,7 +313,7 @@
 - [ ] [Website security](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Website_security)
 
 ### [Django Web Framework (Python)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
-- [ ] - 
+
 - [ ] [Django introduction](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction)
 - [ ] [Setting up a Django development environment](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment)
 - [ ] [Django Tutorial: The Local Library website](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Tutorial_local_library_website)
