@@ -33,38 +33,38 @@
 - [x] [Multimedia and embedding](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding)
 - [x] [Images in HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Images_in_HTML)
 - [x] [Video and audio content](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content)
-- [ ] [From object to iframe — other embedding technologies](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
-- [ ] [Adding vector graphics to the web](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web)
-- [ ] [Responsive images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
-- [ ] [Mozilla splash page](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Mozilla_splash_page)
+- [x] [From object to iframe — other embedding technologies](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
+- [x] [Adding vector graphics to the web](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web)
+- [x] [Responsive images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
+- [x] [Mozilla splash page](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Mozilla_splash_page)
 
 ### HTML tables
 
-- [ ] [HTML tables](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables)
-- [ ] [HTML table basics](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics)
-- [ ] [HTML table advanced features and accessibility](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced)
-- [ ] [Structuring planet data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Structuring_planet_data)
+- [x] [HTML tables](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables)
+- [x] [HTML table basics](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics)
+- [x] [HTML table advanced features and accessibility](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced)
+- [x] [Structuring planet data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Structuring_planet_data)
 
 ## CSS — Styling the web
 
 ### CSS first steps
 
-- [ ] [CSS first steps overview](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps)
-- [ ] [What is CSS?](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS)
-- [ ] [Getting started with CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started)
-- [ ] [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
-- [ ] [How CSS works](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_works)
-- [ ] [Styling a biography page](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Styling_a_biography_page)
+- [x] [CSS first steps overview](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps)
+- [x] [What is CSS?](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS)
+- [x] [Getting started with CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started)
+- [x] [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
+- [x] [How CSS works](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_works)
+- [x] [Styling a biography page](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Styling_a_biography_page)
 
 ### CSS building blocks
 
-- [ ] [CSS building blocks](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
-- [ ] [CSS selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)
-- [ ] [Type, class, and ID selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Type_Class_and_ID_Selectors)
-- [ ] [Attribute selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Attribute_selectors)
-- [ ] [Pseudo-classes and pseudo-elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Pseudo-classes_and_pseudo-elements)
-- [ ] [Combinators](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Combinators)
-- [ ] [Cascade, specificity, and inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)
+- [x] [CSS building blocks](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
+- [x] [CSS selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)
+- [x] [Type, class, and ID selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Type_Class_and_ID_Selectors)
+- [x] [Attribute selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Attribute_selectors)
+- [x] [Pseudo-classes and pseudo-elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Pseudo-classes_and_pseudo-elements)
+- [x] [Combinators](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors/Combinators)
+- [x] [Cascade, specificity, and inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)
 - [ ] [Cascade layers](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_layers)
 - [ ] [The box model](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model)
 - [ ] [Backgrounds and borders](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Backgrounds_and_borders)
@@ -164,9 +164,9 @@
 
 ## [Web forms — Working with user data](https://developer.mozilla.org/en-US/docs/Learn/Forms)
 
-### Core forms learning pathway
+### Web form building blocks
 
-- [ ] [Web forms — Working with user data](https://developer.mozilla.org/en-US/docs/Learn/Forms)
+- [ ] [Web form building blocks](https://developer.mozilla.org/en-US/docs/Learn/Forms)
 - [ ] [Your first form](https://developer.mozilla.org/en-US/docs/Learn/Forms/Your_first_form)
 - [ ] [How to structure a web form](https://developer.mozilla.org/en-US/docs/Learn/Forms/How_to_structure_a_web_form)
 - [ ] [Basic native form controls](https://developer.mozilla.org/en-US/docs/Learn/Forms/Basic_native_form_controls)
@@ -178,11 +178,12 @@
 - [ ] [Client-side form validation](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation)
 - [ ] [Sending form data](https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data)
 
-### Advanced forms articles
+### Advanced web form techniques
 
 - [ ] [How to build custom form controls](https://developer.mozilla.org/en-US/docs/Learn/Forms/How_to_build_custom_form_controls)
 - [ ] [Sending forms through JavaScript](https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_forms_through_JavaScript)
 - [ ] [CSS property compatibility table for form controls](https://developer.mozilla.org/en-US/docs/Learn/Forms/Property_compatibility_table_for_form_controls)
+- [ ] [HTML forms in legacy browsers](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML_forms_in_legacy_browsers)
 
 ## [Accessibility — Make the web usable by everyone](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
 
@@ -219,18 +220,31 @@
 
 - [ ] [MathML first steps overview](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps)
 - [ ] [Getting started with MathML](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Getting_started)
+- [ ] [MathML Text Containers](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Text_containers)
+- [ ] [MathML fractions and roots](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Fractions_and_roots)
+- [ ] [MathML scripted elements](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Scripts)
+- [ ] [MathML tables](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Tables)
 - [ ] [Three famous mathematical formulas](https://developer.mozilla.org/en-US/docs/Learn/MathML/First_steps/Three_famous_mathematical_formulas)
+
+## [Games — Developing games for the web](https://developer.mozilla.org/en-US/docs/Games)
+
+### Guides and tutorials
+
+- [ ] [Introduction to game development for the Web](https://developer.mozilla.org/en-US/docs/Games/Introduction)
+- [ ] [Techniques for game development](https://developer.mozilla.org/en-US/docs/Games/Techniques)
+- [ ] [Tutorials](https://developer.mozilla.org/en-US/docs/Games/Tutorials)
+- [ ] [Publishing games](https://developer.mozilla.org/en-US/docs/Games/Publishing_games)
 
 ## [Tools and testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing)
 
 ### Client-side web development tools
 
-- [ ] - [Understanding client-side web development tools](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools)
-- [ ] - [Client-side tooling overview](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Overview)
-- [ ] - [Command line crash course](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line)
-- [ ] - [Package management basics](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Package_management)
-- [ ] - [Introducing a complete toolchain](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Introducing_complete_toolchain)
-- [ ] - [Deploying our app](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Deployment)
+- [ ] [Understanding client-side web development tools](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools)
+- [ ] [Client-side tooling overview](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Overview)
+- [ ] [Command line crash course](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line)
+- [ ] [Package management basics](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Package_management)
+- [ ] [Introducing a complete toolchain](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Introducing_complete_toolchain)
+- [ ] [Deploying our app](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Deployment)
 
 ### Introduction to client-side frameworks
 
@@ -279,7 +293,7 @@
 - [ ] [TypeScript support in Svelte](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_TypeScript)
 - [ ] [Deployment and next steps](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_deployment_next)
 
-### [Angular](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_getting_started)
+### Angular
 
 - [ ] [Getting started with Angular](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_getting_started)
 - [ ] [Beginning our Angular todo list app](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_todo_list_beginning)
@@ -288,10 +302,11 @@
 - [ ] [Filtering our to-do items](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_filtering)
 - [ ] [Building Angular applications and further resources](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_building)
 
-### [Git and GitHub](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
+### Git and GitHub
+
 - [ ] [Git and GitHub](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
 
-### [Cross browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing)
+### Cross browser testing
 
 - [ ] [Cross browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing)
 - [ ] [Introduction to cross-browser testing](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Introduction)
@@ -305,14 +320,14 @@
 
 ## [Server-side website programming](https://developer.mozilla.org/en-US/docs/Learn/Server-side)
 
-### [First steps](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps)
+### First steps
 
 - [ ] [Introduction to the server side](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction)
 - [ ] [Client-Server Overview](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview)
 - [ ] [Server-side web frameworks](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Web_frameworks)
 - [ ] [Website security](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Website_security)
 
-### [Django Web Framework (Python)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
+### Django Web Framework (Python)
 
 - [ ] [Django introduction](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction)
 - [ ] [Setting up a Django development environment](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment)
